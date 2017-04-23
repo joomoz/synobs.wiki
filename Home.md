@@ -9,3 +9,6 @@
 * 09.04.2017 - 2h - Sovellus hakee havaintoasemille koordinaatit. Konffattu Travis, putki Herokuun ja CodeClimate käyttöön.
 * 18.04.2017 - 2h - Tietokantataulu havainnoille. Lisäksi aloitettu havaintojen hakuskriptin teko.
 * 19.04.2017 - 3h - Lisää säätöä Nokogirin kanssa, mutta havaintojen parsiminen ei ole vielä valmis.
+* 23.04.2017 - 4h - Havaintojen linkkaus havaintoasemiin saatu toimimaan itsemääritellyllä id:llä.
+
+Yhteensä 26 tuntia.
