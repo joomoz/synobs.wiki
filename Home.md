@@ -10,5 +10,6 @@
 * 18.04.2017 - 2h - Tietokantataulu havainnoille. Lisäksi aloitettu havaintojen hakuskriptin teko.
 * 19.04.2017 - 3h - Lisää säätöä Nokogirin kanssa, mutta havaintojen parsiminen ei ole vielä valmis.
 * 23.04.2017 - 4h - Havaintojen linkkaus havaintoasemiin saatu toimimaan itsemääritellyllä id:llä.
+* 24.04.2017 - 2h - Ulkoasua hiottu, lisätty linkkejä, infoa yms.
 
-Yhteensä 26 tuntia.
+Yhteensä 28 tuntia.
