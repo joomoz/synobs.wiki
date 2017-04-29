@@ -11,5 +11,6 @@
 * 19.04.2017 - 3h - Lisää säätöä Nokogirin kanssa, mutta havaintojen parsiminen ei ole vielä valmis.
 * 23.04.2017 - 4h - Havaintojen linkkaus havaintoasemiin saatu toimimaan itsemääritellyllä id:llä.
 * 24.04.2017 - 2h - Ulkoasua hiottu, lisätty linkkejä, infoa yms.
+* 29.04.2017 - 10h - Lisätty käyttäjä(user) salasanalla sekä sessiot. Lisätty myös käyttäjälle mahdollisuus lisätä lempiasemia. 
 
-Yhteensä 28 tuntia.
+Yhteensä 38 tuntia.
