@@ -13,5 +13,6 @@
 * 24.04.2017 - 2h - Ulkoasua hiottu, lisätty linkkejä, infoa yms.
 * 29.04.2017 - 10h - Lisätty käyttäjä(user) salasanalla sekä sessiot. Lisätty myös käyttäjälle mahdollisuus lisätä lempiasemia. 
 * 30.04.2017 - 6h - Rspec specejä modeleille ja feature-testejä havaintoasemille. Lisäksi Coveralls konffattu toimimaan.
+*1.5.2017 - 5h - Lisää testejä ja kattavuus jo varsin hyvä. Lisäksi otettu käyttöön sivutus (pagination) asemat listaavalla sivulla.
 
-Yhteensä 44 tuntia.
+Yhteensä 49 tuntia.
