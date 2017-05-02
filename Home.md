@@ -14,5 +14,6 @@
 * 29.04.2017 - 10h - Lisätty käyttäjä(user) salasanalla sekä sessiot. Lisätty myös käyttäjälle mahdollisuus lisätä lempiasemia. 
 * 30.04.2017 - 6h - Rspec specejä modeleille ja feature-testejä havaintoasemille. Lisäksi Coveralls konffattu toimimaan.
 * 01.05.2017 - 5h - Lisää testejä ja kattavuus jo varsin hyvä. Lisäksi otettu käyttöön sivutus (pagination) asemat listaavalla sivulla.
+* 02.05.2017 - 1h - Havaintoasemat päivitetään linkkiä painamalla eikä enää joka kerta kun indeksisivu ladataan.
 
-Yhteensä 49 tuntia.
+Yhteensä 50 tuntia.
