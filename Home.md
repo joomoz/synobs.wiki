@@ -15,5 +15,6 @@
 * 30.04.2017 - 6h - Rspec specejä modeleille ja feature-testejä havaintoasemille. Lisäksi Coveralls konffattu toimimaan.
 * 01.05.2017 - 5h - Lisää testejä ja kattavuus jo varsin hyvä. Lisäksi otettu käyttöön sivutus (pagination) asemat listaavalla sivulla.
 * 02.05.2017 - 1h - Havaintoasemat päivitetään linkkiä painamalla eikä enää joka kerta kun indeksisivu ladataan.
+* 10.05.2017 - 4h - Painimista havaintojen parsimisen kanssa.
 
-Yhteensä 50 tuntia.
+Yhteensä 54 tuntia.
