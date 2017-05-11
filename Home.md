@@ -16,5 +16,6 @@
 * 01.05.2017 - 5h - Lisää testejä ja kattavuus jo varsin hyvä. Lisäksi otettu käyttöön sivutus (pagination) asemat listaavalla sivulla.
 * 02.05.2017 - 1h - Havaintoasemat päivitetään linkkiä painamalla eikä enää joka kerta kun indeksisivu ladataan.
 * 10.05.2017 - 4h - Painimista havaintojen parsimisen kanssa.
+* 11.05.2017 - 5h - Lämpötilojen haku toimii, kaikkien havaintojen haku ja näppärä tallentaminen työstössä.
 
-Yhteensä 54 tuntia.
+Yhteensä 59 tuntia.
