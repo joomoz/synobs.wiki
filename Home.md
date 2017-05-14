@@ -10,6 +10,13 @@ Lisäksi sovelluksessa on toiminnat käyttäjätilin luomiseen, sisäänkirjautu
 
 Ns. raakahavainnot eivät ole tällä hetkellä käytössä, koska kaikkien havaintojen tallentaminen tietokantaan oli liian hidasta. Tämän projektin puitteissa ei ollut tarpeeksi aikaa hoitaa tallennusta taustalla, mutta tämänkin voisi toteuttaa myöhemmin.
 
+## Datamalli
+5 tietokantataulua:
+User, Observation station, Observation, Daily observation, Favourite station.
+Favourite station taulu on many-to-many yhteyden yhdistävä taulu.
+
+![Datamalli](https://raw.githubusercontent.com/joomoz/synobs/master/Datamalli.png)
+
 ## Testausperiaate
 Testattu rspecillä kattavasti kaikki toiminnallisuudet. Ainoastaan havaintojen haun tesi ei toimi oikein. Ongelma on stubaamisessa, koska muuten koodi toimii oikein. Tappelin tämän kanssa loppuun asti, koska tästä on kiinni se onko kattavuus yli 90% vai nykyinen n. 53%. Koodissa on lisäksi paljon kommentoituja koodirivejä, joissa on valmista toiminnallisuutta jotka otan myöhemmin käyttöön kun kerkeän.
 
