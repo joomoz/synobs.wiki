@@ -17,5 +17,7 @@
 * 02.05.2017 - 1h - Havaintoasemat päivitetään linkkiä painamalla eikä enää joka kerta kun indeksisivu ladataan.
 * 10.05.2017 - 4h - Painimista havaintojen parsimisen kanssa.
 * 11.05.2017 - 5h - Lämpötilojen haku toimii, kaikkien havaintojen haku ja näppärä tallentaminen työstössä.
+* 13.05.2017 - 8h - Kaikkien havaintojen haku onnistui, mutta tietokantaan tallentaminen on liian hidasta. Pitää hieman miettiä uudelleen toteutusta.
 
-Yhteensä 59 tuntia.
+
+Yhteensä 67 tuntia.
