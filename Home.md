@@ -1,6 +1,14 @@
 # Synobs - weather observations RoR application
 Sovelluksen tarkoitus on kerätä ilmatieteen laitoksen avoimesta rajapinnasta säähavaintoasemat ja niiden dataa sekä näyttää näistä kiinnostavia arvoja kuten päivän ylin ja alin lämpötila. Kaikkea haluaami toiminnallisuutta en kerennyt vielä toteuttamaan. Sovellukseen voi myös rekisteröityä, jolloin käyttäjä voi lisätä haluamansa havaintoasemat suosikiksi. Käyttäjän omalla sivullä näytetään nämä suosikkiasemat ja niiden kuluvan päivän lämpötilan ääriarvot.
 
+## Käyttöohje
+Observations stations -sivulta voi katsoa kaikki havaintoasemat ja nimeä klikkaamalla näkee tarkempaa tietoa asemasta. Sisäänkirjautunut käyttäjä voi päivittää asemalista, jolloin tarkastetaan IL:n rajapinnasta olisiko uusia asemia tarjolla. Myöhemmin tuo toiminnallisuus siirretään vain admin-käyttjille
+
+Daily observations sivulla näkyy kuluvan päivän lämpötilojan ääriarvot jokaiselta asemalta. Update todays temperatures nappulasta saa päivitetyt lukemat. Sivun kehitys on vielä pahasti kesken.
+
+Lisäksi sovelluksessa on toiminnat käyttäjätilin luomiseen, sisäänkirjautumiseen sekä omien suosikkiasemien katseluun omalta sivulta, ym.
+
+Ns. raakahavainnot eivät ole tällä hetkellä käytössä, koska kaikkien havaintojen tallentaminen tietokantaan oli liian hidasta. Tämän projektin puitteissa ei ollut tarpeeksi aikaa hoitaa tallennusta taustalla, mutta tämänkin voisi toteuttaa myöhemmin.
 
 ## Testausperiaate
 Testattu rspecillä kattavasti kaikki toiminnallisuudet. Ainoastaan havaintojen haun tesi ei toimi oikein. Ongelma on stubaamisessa, koska muuten koodi toimii oikein. Tappelin tämän kanssa loppuun asti, koska tästä on kiinni se onko kattavuus yli 90% vai nykyinen n. 53%. Koodissa on lisäksi paljon kommentoituja koodirivejä, joissa on valmista toiminnallisuutta jotka otan myöhemmin käyttöön kun kerkeän.
