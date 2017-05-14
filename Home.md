@@ -13,7 +13,7 @@ Ns. raakahavainnot eivät ole tällä hetkellä käytössä, koska kaikkien hava
 ## Testausperiaate
 Testattu rspecillä kattavasti kaikki toiminnallisuudet. Ainoastaan havaintojen haun tesi ei toimi oikein. Ongelma on stubaamisessa, koska muuten koodi toimii oikein. Tappelin tämän kanssa loppuun asti, koska tästä on kiinni se onko kattavuus yli 90% vai nykyinen n. 53%. Koodissa on lisäksi paljon kommentoituja koodirivejä, joissa on valmista toiminnallisuutta jotka otan myöhemmin käyttöön kun kerkeän.
 
-## Työaikakirjanpito:
+## Työaikakirjanpito
 * 19.03.2017 - 2h - Projektin alustus, aiheen valinta ja railsin asennus uuteen ympäristöön.
 * 24.03.2017 - 3h - Testailua Ilmatieteen laitoksen avoimen datan rajapinnan kanssa ja tulevien tietokantataulujen suunnittelua.
 * 25.03.2017 - 2h - Luotu havaintoasemille MVC -härpäkkeet ja alustettu hieman fmi_apia.
