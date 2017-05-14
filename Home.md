@@ -1,4 +1,9 @@
 # Synobs - weather observations RoR application
+Sovelluksen tarkoitus on kerätä ilmatieteen laitoksen avoimesta rajapinnasta säähavaintoasemat ja niiden dataa sekä näyttää näistä kiinnostavia arvoja kuten päivän ylin ja alin lämpötila. Kaikkea haluaami toiminnallisuutta en kerennyt vielä toteuttamaan. Sovellukseen voi myös rekisteröityä, jolloin käyttäjä voi lisätä haluamansa havaintoasemat suosikiksi. Käyttäjän omalla sivullä näytetään nämä suosikkiasemat ja niiden kuluvan päivän lämpötilan ääriarvot.
+
+
+## Testausperiaate
+Testattu rspecillä kattavasti kaikki toiminnallisuudet. Ainoastaan havaintojen haun tesi ei toimi oikein. Ongelma on stubaamisessa, koska muuten koodi toimii oikein. Tappelin tämän kanssa loppuun asti, koska tästä on kiinni se onko kattavuus yli 90% vai nykyinen n. 53%. Koodissa on lisäksi paljon kommentoituja koodirivejä, joissa on valmista toiminnallisuutta jotka otan myöhemmin käyttöön kun kerkeän.
 
 ## Työaikakirjanpito:
 * 19.03.2017 - 2h - Projektin alustus, aiheen valinta ja railsin asennus uuteen ympäristöön.
@@ -18,6 +23,6 @@
 * 10.05.2017 - 4h - Painimista havaintojen parsimisen kanssa.
 * 11.05.2017 - 5h - Lämpötilojen haku toimii, kaikkien havaintojen haku ja näppärä tallentaminen työstössä.
 * 13.05.2017 - 8h - Kaikkien havaintojen haku onnistui, mutta tietokantaan tallentaminen on liian hidasta. Pitää hieman miettiä uudelleen toteutusta.
+* 14.05.2017 - 10h - Lisää testausta, asematiedoissa googlen kartta, bootstrappia muotoiluun, daily_observations taulu päivän havaintoarvoilla, ym.
 
-
-Yhteensä 67 tuntia.
+Yhteensä 77 tuntia.
